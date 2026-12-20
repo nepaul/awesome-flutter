@@ -1115,6 +1115,8 @@ Open Source. Lightweight. Clean. Straightforward. Fast. Powerful.
 
 - ![](https://img.shields.io/github/stars/ChunhThanhDe/Cinema-Booking?style=social) [Cinema Booking - A Completed Functional Flutter App](https://github.com/ChunhThanhDe/Cinema-Booking) - A fully functional Flutter app for booking movie tickets, built with Flutter Clean Template, BLoC, REST API, Firebase Auth, and Unit Tests.
 
+- ![](https://img.shields.io/github/stars/kinverylong-ai/doodhisaab?style=social) [DoodHisaab](https://github.com/kinverylong-ai/doodhisaab) - Offline-first Flutter dairy delivery and payment ledger built with Riverpod, SQLite (`sqflite`) UPSERT draft recovery, `workmanager` daily local backups, and CSV export.
+
 ## Desktop Only
 
 - ![](https://img.shields.io/github/stars/AppFlowy-IO/appflowy?style=social) [appflowy](https://github.com/AppFlowy-IO/appflowy) - Desktop App! The Open Source Notion Alternative(53+% Rust, 41+%Dart, C++...).
